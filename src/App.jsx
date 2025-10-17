@@ -14,12 +14,13 @@ import { Hero } from "./components/Hero"
 import Profile from "./pages/Profile"
 
 const savedUser = localStorage.getItem("user")
+// savedUser.role = 'director'
 const user_id = savedUser ? JSON.parse(savedUser).id : null
 
 const App = () =>{
   const { setCurrUser } = useGlobal()
   useEffect(() => {
-    api.get(`users?id=${user_id}`)
+    api.get(`users/?id=${user_id}`)
       .then(resp => {
         setCurrUser(resp.data[0])
       })

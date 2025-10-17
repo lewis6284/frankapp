@@ -110,7 +110,7 @@ const visibleClients = filtered.filter((client) => {
         ))}
 
         {visibleClients.length === 0 && (
-          <p className="col-span-full text-center text-gray-500">
+          <p className="col-span-full text-center py-2 text-gray-500">
             No clients found.
           </p>
         )}

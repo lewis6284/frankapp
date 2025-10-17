@@ -45,7 +45,7 @@ export const Hero = () => {
           >
             <div className="w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl shadow-xl overflow-hidden flex items-center justify-center">
               <img
-                src="/images/logo.jpeg"
+                src="/static/images/logo.jpeg"
                 alt="Company Logo"
                 className="w-3/4 h-3/4 object-contain"
               />

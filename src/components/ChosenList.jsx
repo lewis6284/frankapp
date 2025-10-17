@@ -3,7 +3,7 @@ import { useState } from "react";
 import { FiPrinter } from "react-icons/fi";
 import QRCode from "qrcode";
 import { formatDate, formatPeriod } from "../FormatDate";
-import logoPath from "/images/logo.jpeg"; // ✅ Ajout du logo
+import logoPath from "../../public/static/images/logo.jpeg"; // ✅ Ajout du logo
 
 export const ChosenList = ({ props }) => {
   const { clients, user, startDate, endDate } = props;

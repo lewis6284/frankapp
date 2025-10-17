@@ -2,7 +2,7 @@ import React from "react";
 import { Link, useLocation } from "react-router-dom";
 import { useAuth } from "../AuthContext";
 import { FiHome, FiSettings } from "react-icons/fi";
-import logo from "../assets/logo.jpeg";
+import logo from "../../public/static/images/logo.jpeg";
 
 const SidebarItem = ({ to, icon: Icon, label }) => {
   const location = useLocation();

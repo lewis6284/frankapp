@@ -103,7 +103,7 @@ const Header = () => {
             {/* Logo + Brand */}
             <div className="flex items-center gap-3">
               <img
-                src="/images/logo.jpeg"
+                src="/static/images/logo.jpeg"
                 alt="Logo"
                 className="w-12 h-12 rounded-full object-cover shadow-lg transition-transform duration-300 hover:scale-105"
               />
@@ -158,7 +158,7 @@ const Header = () => {
         <div className="flex justify-between items-center p-4 border-b">
           <div className="flex items-center gap-2">
             <img
-              src="/images/logo.jpeg"
+              src="/static/images/logo.jpeg"
               alt="Logo"
               className="w-10 h-10 rounded-full object-cover"
             />
