@@ -7,6 +7,7 @@ const ClientForm = () => {
     gender: "female",
     religion: "muslim",
     cv: null,
+    passport_copy: null,
     birth: '',
     photo: null,
     video: null,
@@ -48,6 +49,7 @@ const ClientForm = () => {
         full_name: "",
         gender: "female",
         religion: "muslim",
+        passport_copy: null,
         cv: null,
         birth: '',
         photo: null,
@@ -57,7 +59,7 @@ const ClientForm = () => {
     } catch (err) {
       setError(
         err.response?.data?.detail ||
-          "Failed to register client. Please try again."
+        "Failed to register client. Please try again."
       );
       setMsg("");
     }
@@ -94,7 +96,7 @@ const ClientForm = () => {
                 name="full_name"
                 value={formData.full_name}
                 onChange={handleChange}
-              className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
                 placeholder="Jane Doe"
                 required
               />
@@ -107,7 +109,7 @@ const ClientForm = () => {
                 name="gender"
                 value={formData.gender}
                 onChange={handleChange}
-              className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
                 required
               >
                 <option value="female">Female</option>
@@ -135,7 +137,7 @@ const ClientForm = () => {
                 name="religion"
                 value={formData.religion}
                 onChange={handleChange}
-              className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
                 required
               >
                 <option value="muslim">Muslim</option>
@@ -168,6 +170,19 @@ const ClientForm = () => {
               />
             </div>
 
+
+            <div>
+              <label className="block text-onSecondary mb-1">
+                Passport Copy
+              </label>
+              <input
+                type="file"
+                name="passport_copy"
+                onChange={handleChange}
+                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                accept=".pdf,.jpg,.jpeg,.png"
+              />
+            </div>
             <div>
               <label className="block text-onSecondary mb-1">CV</label>
               <input
