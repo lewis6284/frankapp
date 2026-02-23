@@ -8,6 +8,7 @@ const ClientForm = () => {
     religion: "muslim",
     cv: null,
     passport_copy: null,
+    passport_number: "",
     birth: '',
     photo: null,
     video: null,
@@ -50,6 +51,7 @@ const ClientForm = () => {
         gender: "female",
         religion: "muslim",
         passport_copy: null,
+        passport_number: "",
         cv: null,
         birth: '',
         photo: null,
@@ -96,7 +98,7 @@ const ClientForm = () => {
                 name="full_name"
                 value={formData.full_name}
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2.5 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 placeholder="Jane Doe"
                 required
               />
@@ -109,7 +111,7 @@ const ClientForm = () => {
                 name="gender"
                 value={formData.gender}
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2.5 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 required
               >
                 <option value="female">Female</option>
@@ -125,7 +127,7 @@ const ClientForm = () => {
                 name="birth"
                 value={formData.birth}
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2.5 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 required
               />
             </div>
@@ -137,12 +139,24 @@ const ClientForm = () => {
                 name="religion"
                 value={formData.religion}
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2.5 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 required
               >
                 <option value="muslim">Muslim</option>
                 <option value="christian">Christian</option>
               </select>
+            </div>
+
+            {/* Passport Number */}
+            <div>
+              <label className="block text-onSecondary mb-1">Passport Number</label>
+              <input
+                type="text"
+                name="passport_number"
+                value={formData.passport_number}
+                onChange={handleChange}
+                className="w-full p-2.5 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
+              />
             </div>
 
             {/* Experience */}
@@ -165,7 +179,7 @@ const ClientForm = () => {
                 type="file"
                 name="photo"
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 required
               />
             </div>
@@ -179,7 +193,7 @@ const ClientForm = () => {
                 type="file"
                 name="passport_copy"
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 accept=".pdf,.jpg,.jpeg,.png"
               />
             </div>
@@ -189,7 +203,7 @@ const ClientForm = () => {
                 type="file"
                 name="cv"
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
                 required
               />
             </div>
@@ -200,18 +214,20 @@ const ClientForm = () => {
                 type="file"
                 name="video"
                 onChange={handleChange}
-                className="w-full p-2 border border-gray-200 text-gray-800 focus:outline-none focus:ring-0 hover:border-sky-500"
+                className="w-full p-2 border border-gray-300 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all duration-200"
               />
             </div>
           </div>
 
           {/* Submit */}
-          <button
-            type="submit"
-            className="w-full bg-blue-600 text-white font-semibold p-2 hover:bg-blue-700 transition"
-          >
-            Submit
-          </button>
+          <div className="flex justify-center mt-8">
+            <button
+              type="submit"
+              className="w-full md:w-64 bg-blue-600 text-white font-bold py-3 px-6 rounded-xl hover:bg-blue-700 transform hover:-translate-y-0.5 transition-all shadow-lg text-lg"
+            >
+              Submit Registration
+            </button>
+          </div>
         </form>
       </div>
     </div>

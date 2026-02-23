@@ -139,6 +139,24 @@ export const VideoPlayer = ({ src, poster }) => {
           <span className="text-xs text-white w-14 text-right">{formatTime(currentTime)}</span>
           <span className="text-xs text-white w-14 text-right">-{formatTime(duration - currentTime)}</span>
 
+          {/* Passport Copy Download */}
+          {window.location.pathname.includes('/client/') && (
+            <button
+              className="p-1"
+              onClick={() => {
+                // This is a bit hacky but we don't want to pass too many props
+                // We'll find the download link in the parent if needed or just use a generic way
+                const downloadLink = document.querySelector('a[href*="passports"]');
+                if (downloadLink) downloadLink.click();
+              }}
+              title="Download Passport Copy"
+            >
+              <svg width="20" height="20" fill="none" stroke={accent} strokeWidth="1.5" viewBox="0 0 24 24">
+                <path d="M12 15l-3-3m0 0l3-3m-3 3h8M4 17a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10z" />
+              </svg>
+            </button>
+          )}
+
           {/* Fullscreen */}
           <button className="p-1" onClick={handleFullscreen}>
             {isFullscreen ? (

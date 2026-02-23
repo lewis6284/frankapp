@@ -8,7 +8,7 @@ export default defineConfig({
   resolve: {
     alias: { '@': path.resolve(__dirname, 'src') },
   },
-  // base: '/static/', // ensures HTML points to /static/ for assets
+  base: '/static/', // ensures HTML points to /static/ for assets
   build: {
     outDir: 'dist/static', // output built JS/CSS here
     emptyOutDir: true,
